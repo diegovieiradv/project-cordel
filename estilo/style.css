@@ -1,97 +1,162 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sriracha&display=swap");
 
 :root {
-    --fonte1: 'verdana','geneva','Tahoma','sans-serif';
-    --fonte2:'Passion One', 'sans-serif';
-    --fonte3:"Sriracha", cursive;
+  --fonte1: "Verdana", "Geneva", "Tahoma", sans-serif;
+  --fonte2: "Passion One", sans-serif;
+  --fonte3: "Sriracha", cursive;
+  --cor-primaria: #000000;
+  --cor-secundaria: #ffffff;
+  --cor-fundo: #f5f5f5;
 }
 
-*{
-    margin: 0px;
-    padding: 0px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html, body{
-    min-height: 100%vh;
-    background-color: darkgrey;
-    font-family: var(--fonte1);
+html,
+body {
+  min-height: 100vh;
+  background-color: var(--cor-fundo);
+  font-family: var(--fonte1);
+  scroll-behavior: smooth;
 }
 
-header{
-    background-color: black;
-    color: white;
-    text-align: center;
-    
+header {
+  background-color: var(--cor-primaria);
+  color: var(--cor-secundaria);
+  text-align: center;
+  padding: 3rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 
 header > h1 {
-    padding-top: 50px;
-    font-variant: small-caps;
-    font-family: var(--fonte2);
-    font-size: 8vw;
+  padding-top: 2rem;
+  font-variant: small-caps;
+  font-family: var(--fonte2);
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  letter-spacing: 2px;
+  transition: transform 0.3s ease;
+}
+
+header > h1:hover {
+  transform: scale(1.02);
 }
 
 header > p {
-    padding-bottom: 50px;
+  padding-bottom: 2rem;
+  font-size: 1.1rem;
 }
 
-header a, footer a{
-    color: white;
-    text-decoration: none;
-    font-weight: bolder;
+header a,
+footer a {
+  color: var(--cor-secundaria);
+  text-decoration: none;
+  font-weight: bolder;
+  position: relative;
+  transition: color 0.3s ease;
 }
 
-header a:hover, footer a:hover{
-    text-decoration: underline;
+header a::after,
+footer a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--cor-secundaria);
+  transition: width 0.3s ease;
 }
 
-section{
-    padding-top: 10vh;
-    padding-bottom: 10vh;
-    line-height: 2em;
-    padding-left: 30px;
-    font-family: var(--fonte3);
-    font-size: 3.5vw;
+header a:hover::after,
+footer a:hover::after {
+  width: 100%;
+}
+
+section {
+  padding: 8vh 5vw;
+  line-height: 2em;
+  font-family: var(--fonte3);
+  font-size: clamp(1rem, 3.5vw, 2.5rem);
+  transition: background-color 0.3s ease;
 }
 
 section > p {
-    padding-bottom: 2em;
+  padding-bottom: 2em;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
-section.normal{
-    background-color: white;
-    color: black;
+section.normal {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-primaria);
 }
 
-section.imagem{
-    background-color: rgb(30, 30, 30);
-    color: white;
-    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.559);
-    background-size: cover;
-    background-attachment: fixed;
+section.imagem {
+  background-color: rgb(30, 30, 30);
+  color: var(--cor-secundaria);
+  box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.6);
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+}
 
+section.imagem > p {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  border-radius: 5px;
+  backdrop-filter: blur(2px);
+  transform: translateX(-100%);
+  animation: slideIn 1s forwards;
 }
-section.imagem > p{
-    display: inline-block;
-    padding: 5px;
-    background-color: rgba(0, 0, 0, 0.501);
-    text-shadow: 1px 1px 0px black;
-}
-section#img1{
-    background-image: url('../imagens/background001.jpg');
-    background-position: right center;
-}
-section#img2{ 
-    background-image: url('../imagens/background002.jpg');
-    
 
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+  }
 }
-footer{
-    background-color: black;
-    color: white;
-    text-align: center;
-    padding: 6px;
+
+section#img1 {
+  background-image: url("../imagens/background001.jpg");
+  background-position: right center;
+}
+
+section#img2 {
+  background-image: url("../imagens/background002.jpg");
+  background-position: center center;
+}
+
+footer {
+  background-color: var(--cor-primaria);
+  color: var(--cor-secundaria);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 5vh 3vw;
+  }
+
+  section.imagem > p {
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header > h1 {
+    font-size: clamp(2rem, 6vw, 4rem);
+  }
+
+  section {
+    font-size: clamp(1rem, 4vw, 1.8rem);
+  }
 }
