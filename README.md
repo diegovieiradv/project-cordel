@@ -67,4 +67,4 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 - Poema: Milton Duarte
 - Desenvolvimento inicial: Gustavo Guanabara
-- Modernização e responsividade: [Seu Nome]
+- Modernização e responsividade: [diegovieiradv](https://github.com/diegovieiradv)
