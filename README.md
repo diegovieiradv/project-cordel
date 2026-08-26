@@ -1,6 +1,12 @@
 # 📜 Cordel Moderno
 
+[![Vercel](https://img.shields.io/badge/deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://project-cordel.vercel.app)
+
 Este é um projeto que apresenta o poema "Cordel Moderno" de Milton Duarte em um formato web moderno e interativo. O site utiliza técnicas avançadas de CSS para criar uma experiência de leitura envolvente, com efeitos parallax e animações suaves.
+
+## 🌐 Demo
+
+Acesse o site em produção: **[project-cordel.vercel.app](https://project-cordel.vercel.app)**
 
 ## 🎨 Preview do Projeto
 
