@@ -1,76 +1,25 @@
-# 📜 Cordel Moderno
+# Cordel Moderno
 
-[![Vercel](https://img.shields.io/badge/deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://project-cordel.vercel.app)
+Página de leitura do poema **Cordel Moderno**, de Milton Duarte. O exercício aplica HTML e CSS para alternar trechos em fundo claro e seções ilustradas, sem JavaScript.
 
-Este é um projeto que apresenta o poema "Cordel Moderno" de Milton Duarte em um formato web moderno e interativo. O site utiliza técnicas avançadas de CSS para criar uma experiência de leitura envolvente, com efeitos parallax e animações suaves.
+[Ler na demonstração](https://project-cordel.vercel.app/)
 
-## 🌐 Demo
+![Mockup original da página Cordel Moderno em diferentes telas](imagens/mockup.png)
 
-Acesse o site em produção: **[project-cordel.vercel.app](https://project-cordel.vercel.app)**
+*Mockup original do projeto.*
 
-## 🎨 Preview do Projeto
+## O que observar
 
-<div align="center">
+- Os trechos ilustrados usam imagens de fundo fixas para criar um efeito de profundidade durante a rolagem. A aparência pode variar em navegadores móveis.
+- O tamanho do texto varia com a largura da janela usando `clamp()`. As fontes Passion One e Sriracha vêm do Google Fonts.
+- As estrofes ficam no [HTML](index.html); [estilos, imagens de fundo e breakpoints](estilo/style.css) ficam no CSS.
 
-![Mockup dos Dispositivos](./imagens/mockup.png)
+Abra [`index.html`](index.html) no navegador ou acesse a demonstração. Não há etapa de instalação.
 
-_Interface moderna e responsiva em todos os dispositivos_
+## Créditos
 
-</div>
+- **Poema:** Milton Duarte.
+- **Exercício original:** Gustavo Guanabara, Curso em Vídeo.
+- **Adaptação de estilo e responsividade:** Diego Vieira de Souza.
 
-## 🚀 Tecnologias Utilizadas
-
-- HTML5
-- CSS3 Moderno
-  - Flexbox
-  - CSS Variables
-  - Media Queries
-  - Animations
-  - Transitions
-  - Pseudo-elements
-  - Clamp()
-  - Transform
-  - Box-shadow
-  - Backdrop-filter
-
-## 📱 Responsividade
-
-O site é totalmente responsivo e se adapta a diferentes tamanhos de tela:
-
-- Desktop
-- Tablet
-- Smartphone
-
-## 🎨 Características
-
-- Design moderno e minimalista
-- Efeito parallax nas imagens de fundo
-- Animações suaves nos elementos
-- Tipografia adaptativa
-- Alto contraste para melhor legibilidade
-- Efeitos hover interativos
-- Performance otimizada
-
-## 🌟 Destaques
-
-- Uso de variáveis CSS para consistência visual
-- Animações de entrada suaves
-- Efeitos de hover personalizados
-- Sistema de tipografia responsivo
-- Otimização para diferentes dispositivos
-
-## 🔧 Como Usar
-
-1. Clone este repositório
-2. Abra o arquivo `index.html` em seu navegador
-3. Ou acesse através do GitHub Pages (se disponível)
-
-## 📝 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
-## 🙏 Créditos
-
-- Poema: Milton Duarte
-- Desenvolvimento inicial: Gustavo Guanabara
-- Modernização e responsividade: [diegovieiradv](https://github.com/diegovieiradv)
+[Licença do código](LICENSE). O poema e as imagens mantêm seus respectivos créditos.
